@@ -4,7 +4,7 @@
 
 
 |Title   |Data Types   | Data Sources  | Algorithms | Other notes |
-| ------------ | ------------ | ------------ | ------------ |
+| ------------ | ------------ | ------------ | ------------ |------------ |
 |  [Solar Flare Prediction Model with Three Machine-Learning Algorithms Using Ultraviolet Brightening and Vector Magnetogram](https://arxiv.org/abs/1611.01791 "Solar Flare Prediction Model with Three Machine-Learning Algorithms Using Ultraviolet Brightening and Vector Magnetogram") | Mag, UV, Xray  |SDO, GOES   |kNN, SVM, ERT   | |
 | [Solar Flare Prediction Using SDO/HMI Vector Magnetic Field Data with a Machine-learning Algorithm](https://arxiv.org/abs/1411.1405 "Solar Flare Prediction Using SDO/HMI Vector Magnetic Field Data with a Machine-learning Algorithm")  | Mag  | SDO, GOES   |SVM   | | 
 | [Prediction and warning system of SEP events and solar flares for risk estimation in space launch operations](https://www.swsc-journal.org/articles/swsc/full_html/2016/01/swsc150014/swsc150014.html "Prediction and warning system of SEP events and solar flares for risk estimation in space launch operations")  | ?  |   |   | Describes overall system but not algorithm used |
