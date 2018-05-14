@@ -1,4 +1,4 @@
-##Solar Flare predictions literature page
+## Solar Flare predictions literature page
 
 ### Academic Publications
 
