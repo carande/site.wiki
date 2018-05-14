@@ -2,6 +2,7 @@
 
 ### Academic Publications
 
+
 |Title   |Data Types   | Data Sources  | Algorithms | Other notes |
 | ------------ | ------------ | ------------ | ------------ |
 |  [Solar Flare Prediction Model with Three Machine-Learning Algorithms Using Ultraviolet Brightening and Vector Magnetogram](https://arxiv.org/abs/1611.01791 "Solar Flare Prediction Model with Three Machine-Learning Algorithms Using Ultraviolet Brightening and Vector Magnetogram") | Mag, UV, Xray  |SDO, GOES   |kNN, SVM, ERT   | |
